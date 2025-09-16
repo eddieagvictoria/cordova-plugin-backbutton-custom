@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<plugin id="cordova-plugin-backbutton-custom" version="1.0.0"
+        xmlns="http://apache.org/cordova/ns/plugins/1.0">
+  <name>BackButtonCustom</name>
+
+  <js-module src="www/backbutton.js" name="BackButton">
+    <clobbers target="BackButton" />
+  </js-module>
+
+  <engines>
+    <engine name="cordova" version=">=9.0.0" />
+  </engines>
+
+  <keywords>
+    <keyword>backbutton</keyword>
+    <keyword>cordova</keyword>
+  </keywords>
+</plugin>

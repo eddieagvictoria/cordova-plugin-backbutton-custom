@@ -1,0 +1,12 @@
+{
+  "name": "cordova-plugin-backbutton-custom",
+  "version": "1.0.0",
+  "description": "Plugin Cordova to manage Android back button with a stack-based API",
+  "license": "MIT",
+  "keywords": ["cordova", "backbutton", "android"],
+  "cordova": {
+    "id": "cordova-plugin-backbutton-custom",
+    "platforms": []
+  },
+  "author": "Eddie Garcia <eddieagvictoria@gmail.com>"
+}
